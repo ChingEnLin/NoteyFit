@@ -1,0 +1,5 @@
+.git
+.gitignore
+node_modules/
+.next/
+# We explicitly do NOT ignore .env.local because we want Cloud Build to package it securely into the Cloud Run container at build time!
